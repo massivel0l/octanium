@@ -1,2 +1,2 @@
 # octanium
-octane but linux
+octane studio for linux
